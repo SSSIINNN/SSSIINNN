@@ -26,10 +26,8 @@
 ![Unity](https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white)
 
 ## 📚 Development Notes
-- Unity New Input System 학습
-- Rigidbody2D 및 GroundCheck 오류 분석
-- Animator 상태 전환과 Exit Time
-- TextMeshPro 한글 폰트 이슈
+- 현재 로블록스 게임 DungeonBreaker 개발중
+- 
 
 ## 🔗 Links
 - [Notion Portfolio](https://app.notion.com/p/4177e7032af581049941e7f0a772eeea)
