@@ -22,7 +22,15 @@
 
 ## 학술제
 
-- Unity 몬스터 씬 스크립트 초안 · [MonsterScene.cs](학술제/MonsterScene.cs)
+### MONSTER · Unity 2D 몬스터 전투 프로토타입
+
+물·불·나무 속성의 몬스터 3종을 배치하고, 플레이어를 직접 움직여 추적과 피해 판정을 확인할 수 있는 테스트 씬입니다.
+
+- **물·나무 몬스터**는 플레이어를 추적해 사거리 안에서 공격합니다. 물 몬스터는 지속 피해도 줍니다.
+- **불 몬스터**는 플레이어를 감지하면 자폭 카운트다운을 시작합니다. 폭발 범위 안의 플레이어와 다른 몬스터가 피해를 받습니다.
+- **전투 테스트**에서 WASD 또는 방향키로 플레이어를 움직이고, 공격·폭발 범위와 누적 피해를 화면에서 확인할 수 있습니다. Unity 인스펙터에서 공격력, 이동 속도, 감지 범위 등을 조정할 수 있습니다.
+
+[몬스터 전투 코드](학술제/Assets/Scripts/Monster.cs) · [테스트 플레이어 코드](학술제/Assets/Scripts/MonsterTestPlayer.cs) · [커스텀 인스펙터 코드](학술제/Assets/Scripts/Editor/MonsterInspector.cs)
 
 ## 🧰 Tech Stack
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
