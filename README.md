@@ -20,6 +20,10 @@
 
 > 위 항목은 학습·제작 이력을 정리하기 위한 초안입니다. 실제 완성 여부와 구현 범위는 프로젝트별로 확인 후 업데이트합니다.
 
+## 학술제
+
+- Unity 몬스터 씬 스크립트 초안 · [MonsterScene.cs](학술제/MonsterScene.cs)
+
 ## 🧰 Tech Stack
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
